@@ -1,0 +1,24 @@
+{
+  "name": "check-random-utils",
+  "version": "1.0.0",
+  "description": "To return the random number, upto limit n",
+  "keywords": [
+    "random",
+    "number"
+  ],
+  "homepage": "https://github.com/SriProjects/check_random#readme",
+  "bugs": {
+    "url": "https://github.com/SriProjects/check_random/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SriProjects/check_random.git"
+  },
+  "license": "ISC",
+  "author": "Sridevi R V",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
